@@ -95,5 +95,6 @@ description: 将 AI 生成的平庸内容改写为极具“人味儿”的高质
 ```
 
 ### 💾 文件保存说明
-完成上述输出后，你必须调用 `write_file` 工具将“最终改写文本”部分的内容保存到一个新的 `.md` 文件中。
-**存储路径规则**：必须保存在 `content/[topic]/` 目录下（例如 `content/my_topic/my_topic_humanized.md`）。
+完成上述输出后，你必须将“最终改写文本”部分保存到一个新的 `.md` 文件中。
+**存储路径规则**：优先保存在 `content/[topic]/` 目录下（例如 `content/my_topic/my_topic_humanized.md`）。
+**文件名建议**：可包含 `_polished` 或 `_humanized` 后缀，便于区分版本。

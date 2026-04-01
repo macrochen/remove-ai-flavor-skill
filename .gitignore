@@ -6,7 +6,6 @@ __pycache__/
 .idea/
 .vscode/
 node_modules/
-
 # Added by github-skill-publisher
 venv/
 build/
